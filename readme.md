@@ -1,7 +1,6 @@
 # Ultra-Fast File Transfer System
 
-A high-performance, multi-threaded file transfer system optimized for large datasets with compression, checksums, and robust error handling.
-
+A high-performance, asynchronous file transfer system optimised for extensive data with compression, checksums, and robust error handling. Suitable for system-to-system file transfer.
 ## Features
 
 - **High Performance**: Multi-threaded architecture with configurable worker threads
