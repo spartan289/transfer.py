@@ -218,16 +218,6 @@ For transfers across networks, configure port forwarding on the server's router 
 5. Client verifies data integrity using checksums
 6. Completion signal sent when transfer finishes
 
-### Security Considerations
-- **No authentication**: Anyone can connect to the server
-- **No encryption**: Data sent in plain text
-- **File permissions**: Preserves relative paths but not permissions
-
-For production use, consider:
-- Running through VPN or secure network
-- Adding authentication mechanisms
-- Using SSH tunneling for encryption
-- Restricting server bind address
 
 ## File Structure
 
